@@ -4,7 +4,7 @@
 
 To get started with the DragonWeb API, you will have to clone the project and open it with Visual Studio.
 
-<img src="https://i.imgur.com/aPqvQVR.png" width="700">
+<img src="https://i.imgur.com/t5EFmEp.png" width="700">
 
 ### Step 2
 
