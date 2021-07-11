@@ -21,5 +21,6 @@ Select the Class template and rename the file to whatever you want.
 ### Step 4
 
 Set up your file to look like the image below, removing all unnecessary text.
+Note that your class name should be what ever you named your file to.
 
 <img src="https://i.imgur.com/KWUnO6F.png" width="700">
