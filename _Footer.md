@@ -1,1 +1,1 @@
-### Author: M1nordragon
+### Wiki by M1nordragon
