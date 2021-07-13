@@ -3,4 +3,4 @@
 
 ## [Getting Started](Getting-Started)	
 
-## [Test_create tool](Test_create-tool)
+## [Adding Chrome to Path](Adding-Chrome-to-Path)
