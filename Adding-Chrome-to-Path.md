@@ -20,4 +20,4 @@ Now we will need the location of Chrome in your File Explorer. Usually, it will 
 
 Once you’ve got the location of Chrome, go back to the “Edit environment variable” window. Click “New” and paste/type the path. Now click “OK” to close the current and all the other windows we’ve opened. At this point, I recommend that you restart your computer because there have been issues where adding to the “Path” doesn’t apply until the computer is restarted.
 
-### In the next page, we will make our first program that gets a random word from a random word generating website!
+### In the [next page](https://github.com/M1nordragon/DragonWeb-API/wiki/Random-Word-Grabber), we will make our first program that gets a random word from a random word generating website!
