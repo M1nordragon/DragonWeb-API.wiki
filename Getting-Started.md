@@ -1,5 +1,3 @@
-## Getting Started
-
 ### Step 1
 
 To get started with the DragonWeb API, you will have to clone the project and open it with Visual Studio.
