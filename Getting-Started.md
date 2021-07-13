@@ -24,4 +24,4 @@ Note that your class name should be what ever you named your file to.
 <img src="https://i.imgur.com/KWUnO6F.png" width="700">
 
 ### You've successfully set up your project with the DragonWeb API!
-### In the next page, we'll be making a shortcut on our system so we can access Chrome from anywhere in our code.
+### In the [next page](https://github.com/M1nordragon/DragonWeb-API/wiki/Adding-Chrome-to-Path), we'll be making a shortcut on our system so we can access Chrome from anywhere in our code.
