@@ -4,9 +4,11 @@ There is one more thing we need to do in order for us to be able to use the chro
 
 <img src="https://i.imgur.com/S1Dai2P.png" width="500" height="400">
 
+### Step 2
+
 We will then check if we are on the “Advanced” tab. If not, click on that. Then click on the “Environment Variables…” button. This should open up a new window that looks like this:
 
-https://i.imgur.com/GWL4GKg.png
+<img src="https://i.imgur.com/GWL4GKg.png" width="500" height="400">
 
 In the “System variables” panel, scroll down until you see a variable called “Path”. Select that and click the “Edit…” button. This should open up a new window once again.
 
