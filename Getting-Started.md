@@ -25,5 +25,5 @@ Note that your class name should be what ever you named your file to.
 
 <img src="https://i.imgur.com/KWUnO6F.png" width="700">
 
-### You've successfully set up your web scraping project with the DragonWeb API! 
-### In the next page, you'll be ready to build a simple web scraper that grabs a random word from a randomly generating word website.
+### You've successfully set up your project with the DragonWeb API!
+### In the next page, we'll be making a shortcut on our system so we can access Chrome from anywhere in our code.
