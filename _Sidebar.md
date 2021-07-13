@@ -1,6 +1,6 @@
 # Overview	
  [Home](Home)
 
- [XML specification](XML-specification)	
+ [Getting Started](Getting Started)	
 
  [Test_create tool](Test_create-tool)
