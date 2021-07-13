@@ -8,7 +8,7 @@ There is one more thing we need to do in order for us to be able to use the chro
 
 We will then check if we are on the “Advanced” tab. If not, click on that. Then click on the “Environment Variables…” button. This should open up a new window that looks like this:
 
-<img src="https://i.imgur.com/GWL4GKg.png" width="500" height="400">
+<img src="https://i.imgur.com/GWL4GKg.png" width="400" height="450">
 
 In the “System variables” panel, scroll down until you see a variable called “Path”. Select that and click the “Edit…” button. This should open up a new window once again.
 
